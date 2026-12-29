@@ -1,0 +1,52 @@
+html {
+  font-family: "Arial";
+  margin: 0px;
+  padding: 0px;
+  padding-left: 10px;
+  padding-right: 10px;
+  width: 100%;
+}
+
+div.nameHolder {
+  margin: 0px;
+  padding: 0px;
+  padding-bottom: 20px;
+  position: absolute;
+  top: 6px;
+}
+
+img {
+  margin-bottom: 12px;
+}
+
+table {
+  margin: 0px;
+  padding: 0px;
+  position: absolute;
+  top: 5px;
+  width: 100%;
+}
+
+td, td, body {
+  margin: 0px;
+  padding: 0px;
+}
+
+td.topLine {
+  box-shadow: 0 1px 0 #000 inset;
+  height: 40px;
+  width: 100%;
+}
+
+td.midLine {
+  box-shadow: 0 1px 0 #000 inset;
+  height: 42px;
+  width: 100%;
+}
+
+td.bottomLine {
+  box-shadow: 0 1px 0 #000 inset;
+  padding-bottom: 12px;
+  height: 28px;
+  width: 100%;
+}
