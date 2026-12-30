@@ -1,3 +1,8 @@
+ @font-face {
+  font-family: dashFont; /* set name */
+  src: url(../fonts/print-clearly-font/print_dashed_tt.ttf); /* url of the font */
+}
+
 html {
   font-family: "Arial";
   margin: 0px;
@@ -8,10 +13,11 @@ html {
 }
 
 div.nameHolder {
+  font-family: dashFont;
   margin: 0px;
   padding: 0px;
-  padding-bottom: 20px;
   position: absolute;
+  font-size: 144px;
   top: 6px;
 }
 
@@ -23,7 +29,7 @@ table {
   margin: 0px;
   padding: 0px;
   position: absolute;
-  top: 5px;
+  top: 25px;
   width: 100%;
 }
 
@@ -34,19 +40,24 @@ td, td, body {
 
 td.topLine {
   box-shadow: 0 1px 0 #000 inset;
-  height: 40px;
+  height: 39px;
   width: 100%;
 }
 
 td.midLine {
   box-shadow: 0 1px 0 #000 inset;
-  height: 42px;
+  height: 45px;
   width: 100%;
 }
 
 td.bottomLine {
   box-shadow: 0 1px 0 #000 inset;
-  padding-bottom: 12px;
+  padding-bottom: 27px;
   height: 28px;
   width: 100%;
+}
+
+.buttonLink {
+  color: black;
+  text-decoration: none;
 }
