@@ -1,6 +1,6 @@
-import { jsPDF } from "jspdf";
+// import { jsPDF } from "jspdf";
 
-export const toCSV = (data, fileName) => {
+const toCSV = (data, fileName) => {
   let fileType = 'text/csv;charset=utf-8;';
   let blob = new Blob([data], { type: fileType });
   const element = document.createElement("a");
@@ -10,7 +10,7 @@ export const toCSV = (data, fileName) => {
   element.click();
 }
 
-export const toPDF = async (data, fileName) => {
+const toPDF = async (data, fileName) => {
   const doc = new jsPDF();
   let pageHeight = doc.internal.pageSize.getHeight();
   await doc.html(data[0], {
@@ -38,7 +38,7 @@ export const toPDF = async (data, fileName) => {
   });
 }
 
-export const toMSWord = async (data, fileName) => {
+const toMSWord = async (data, fileName) => {
   let fileType = 'application/msword';
   let blob = new Blob([data], { type: fileType });
   const element = document.createElement("a");

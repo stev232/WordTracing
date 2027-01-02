@@ -1,19 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html id="htmlDocument">
 
 <head>
-  <link rel="stylesheet" href="./assets/css/styles.css">
+  <style>
+    * {}
+
+    /* empty stylesheet0 solves the problem */
+  </style>
+  <!-- <link rel="stylesheet" type="text/css" href="./assets/css/styles.css" crossorigin="anonymous"> -->
+  <link rel="stylesheet" type="text/css" href="./assets/css/styles.css">
 </head>
 
 <body>
   <div id="rosterCountHolder">
     <label>How many students do you have?</label>
     <input type="number" style="width: 50px" id="rosterCount"></input><br />
-    <button id="submitRosterCount"><a href="./demo.html" class="buttonLink">Add Students</a></button>
+    <button id="submitRosterCount">Add Students</button>
   </div>
+  <div id="rosterHolder" style="display: none">
+    <input type="checkbox" id="firstNameOnly"></input><label>First Name Only Row</label><br />
+    <input type="checkbox" id="middleNameOnly"></input><label>Middle Name Only Row</label><br />
+    <input type="checkbox" id="lastNameOnly"></input><label>Last Name Only Row</label><br />
+    <input type="checkbox" id="fullName" checked></input><label>Full Name Row</label><br />
+    <input type="radio"><br />
+    <div id="studentRoster">
+    </div>
+    <button id="submitRoster">Generate Work Sheet</button>
+  </div>
+  <div id="pdfDemo" style="display: none">
+    <div id="demoContainer">
+      <div class="nameHolder" id="nameHolder">
+      </div>
+      <table class="lineFormatter" id="lineFormatter">
+      </table>
+    </div>
+    <button id="pdfDownload" style="display: none"><i className="fas fa-download" />Download Printable PDF</button>
+    <button id="docXDownload" style="display: none"><i className="fas fa-download" />Download Printable Word
+      Doc</button>
+  </div>
+  <button id="resetRoster" style="display: none; z-index: 1">Clear Roster</button>
   <script src="https://code.jquery.com/jquery-3.6.3.js" integrity="sha256-nQLuAZGRRcILA+6dMBOvcRh5Pe310sBpanc6+QBmyVM="
     crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dom-to-image/2.6.0/dom-to-image.min.js"
+    integrity="sha512-01CJ9/g7e8cUmY0DFTMcUw/ikS799FHiOA0eyHsUWfOetgbx/t6oV4otQ5zXKQyIrQGTHSmRVPIgrgLcZi/WMA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.5.3/purify.min.js"
+    integrity="sha512-Zpkj5M2Wb9SE7CO/mspMwoLnM1GncA1PL8gQ6fXI+oYe2pcHGAGEQgFS4gyR4sWUaJpPWV+QjrkmtMfcOzLX3A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"
+    integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script src="https://riversun.github.io/jsframe/jsframe.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/4.2.1/jspdf.umd.min.js"
+    integrity="sha512-plOdviVmws4Y3JAvbnpfKb2hVxKM1lCwsi3vmElYRj+tiDLffZ4FVUj5a8vyKJ9pIgl8JCAHEJ4D1iUKBecswg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="./assets/javascript/index.js"></script>
 </body>
 
 </html>
